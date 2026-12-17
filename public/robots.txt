@@ -1,4 +1,7 @@
 User-agent: *
+# Cloudflare-managed endpoints are not website content.
+Allow: /cdn-cgi/image/
+Disallow: /cdn-cgi/
 Allow: /
 
 Sitemap: https://contractormoneytools.com/sitemap-index.xml
